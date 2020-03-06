@@ -1,17 +1,18 @@
 **Welcome to the Professional-Services-Artsource wiki!**
 
-Welcome to the 20-S1-2-C-Professional-Services wiki!
-[To Landing Page ->](https://github.com/RuiZhang0730/20-S1-2-C-Professional-Services)
 
-[Statement of Work]()
+[To Landing Page ->](https://github.com/20-S1-2-C-Professional-Services/Professional-Services-Artsource)
+
+[Statement of Work](https://github.com/20-S1-2-C-Professional-Services/Professional-Services-Artsource/wiki/Statement-of-Work)
 
 [Public Trello Board](https://trello.com/)
 
 [Google drive]()
+
 # Meetings
-* [Meetings page]()
+* [Meetings page](https://github.com/20-S1-2-C-Professional-Services/Professional-Services-Artsource/wiki/Meetings)
 
 # Audits
-* [Audit 1](https://)
-* [Audit 2](https://)
-* [Audit 3](https://)
+* [Audit 1](https://github.com/20-S1-2-C-Professional-Services/Professional-Services-Artsource/wiki/Audit-1)
+* [Audit 2](https://github.com/20-S1-2-C-Professional-Services/Professional-Services-Artsource/wiki/Audit-2)
+* [Audit 3](https://github.com/20-S1-2-C-Professional-Services/Professional-Services-Artsource/wiki/Audit-3)
