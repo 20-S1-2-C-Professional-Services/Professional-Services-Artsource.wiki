@@ -2,6 +2,6 @@
 
 # **Week3**
 
-* [Agenda]()
+* [Agenda](https://drive.google.com/drive/folders/13aMZ7fPfjgyovl4hWlikVCeLKrBbDft4)
 
-* [Minutes]()
+* [Minutes](https://drive.google.com/drive/folders/13aMZ7fPfjgyovl4hWlikVCeLKrBbDft4)
