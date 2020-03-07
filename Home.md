@@ -5,9 +5,9 @@
 
 [Statement of Work](https://github.com/20-S1-2-C-Professional-Services/Professional-Services-Artsource/wiki/Statement-of-Work)
 
-[Public Trello Board](https://trello.com/)
+[Public Trello Board](https://trello.com/b/SSa7jXPK/artsource)
 
-[Google drive]()
+[Google drive](https://drive.google.com/drive/folders/1Xfq7Ruo_GspdJjo7WOUox2QbkW-Op9S2)
 
 # Meetings
 * [Meetings page](https://github.com/20-S1-2-C-Professional-Services/Professional-Services-Artsource/wiki/Meetings)
