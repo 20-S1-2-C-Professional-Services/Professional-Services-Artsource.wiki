@@ -20,7 +20,7 @@ The purpose of this team is to build a direct platform between artists and custo
 1. Stakeholder: Jill Bruce *artsourceglobal@gmail.com.au*
 2. Team members: Joshua Trevor, Rui Zhang, Xiaoxiang Kong, Yu Qiao, Zongyuan Sui
 3. Customers: artists and people who want to rent artworks
-4. Evaluation team: tutor 
+4. Evaluation team: tutor Gregory Jolley, shadow team (if we have)
 
 # **Roles**
 
