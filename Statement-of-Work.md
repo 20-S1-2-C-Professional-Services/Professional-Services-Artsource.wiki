@@ -24,7 +24,7 @@ The purpose of this team is to build a direct platform between artists and custo
 
 # **Roles**
 
-Everyone’s roles :
+Everyone’s roles:
 *  Joshua Trevor: Spokesperson, Web Designer, Project Manager, Developer
 *  Rui Zhang: Spokesperson, Risk Manager, Developer
 *  Xiaoxiang Kong: Web Designer, UX analyst & designer
