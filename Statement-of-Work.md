@@ -42,11 +42,66 @@ Everyone’s roles:
 * Implementation of the design of auto-verification system
 
 # **Deliverables**
-* Statement of work. 
-* Draft design blueprint of new website layout.
-* Draft functionalities design of tag and search system and the auto-verification system.
-* Verified design blueprint of new website layout.
-* Verified functionalities design of tag and search system and the auto-verification system.
-* Verified implementation of the design of new websit layout
-* Verified implementation of the design of tag and search system
-* Verified implementation of the design of auto-verification system
+## Design  (Reference:  Google Arts and Culture)
+* Gallery page
+* Works with a finite number of predetermined artworks
+* Works adaptively with any number of predetermined artworks
+* Works adaptively with a any number of random artworks
+* Allows custom categories and configurations
+* Artwork/author page
+* Display a selection of their other artwork
+* Display all relevant author information after reading it from database/file
+* Is not filled with excessive whitespace when viewing wide/tall images (Adaptively place text above/beside image or resize/crop image)
+* Interact with the google map.
+* “About us/introduction” page (current homepage)
+* Repaired/completed (currently there are many broken/empty parts, but otherwise well designed)
+
+## Technical  (Get up and running for five)
+* sign-in/sign-up problems  Register artists
+* Relevant and easy sign up experience for artists.  Make it easy and fun. 
+* For example, how fun Typeform makes surveys - its easy and fun.  How can we make classification of their art  fun and easy?  
+* Allow artists to self classify and tag their artworks. (We will learn from the patterns that artists create)
+* Set up some parameters - preset the classification categories to begin with  (I have thought deeply about this and have some notes and ideas on how best to think about this. Bluthumb.com.au may provide some good ideas around classification
+* Within that, provide artists some freedom for how they may want to classify
+* The classification should be a Customer centric category list. 
+* In the sign up process you may wish to ask artists to 
+Provide referees - nominated by other artists.  Maybe we need a validation process that gets the referees to answer a set true/false questions.  
+* (JILL) Put a disclaimer in the legal docs that artists may misrepresent themselves. 
+* Auto-verification of emails
+* Allow administrator to approve/add artwork through website (interface)
+* Fix problems of profile: Allow users to change their details (bio, artwork details, favorite etc.) Currently once a listing is made it can’t be changed by the user
+* Create working booking system (without payment system)
+* Email subscription system/allow notifications through email
+* Classify artwork - Tagging of artwork/authors
+* Search feature
+
+## Documentation
+* Technical plan
+* Risk assessment metrics/specifications 
+* Decision/reflection logs, change management logs
+* Meeting minutes
+
+
+# Minimum viable product draft
+
+## Design:
+* Gallery page redesign which adaptively shows any number of artwork.  (The Google Arts and Culture webpage is a great example of this)
+* Artwork/author page displays relevant author information, has minimal whitespace regardless of artwork dimensions and displays some of the artist’s other work.m (Google ares and culture website again)
+* About us/the introduction page is similar, but with no broken parts and briefly explains Remarkable Art  (Great pick up on change of name!) and what it’s about (I can write the words for this if you want - or happy for you to do so and flick it to me for review).
+
+## Technical:
+* Sign in/sign-up works correctly
+* Allow users to modify their profiles (bio, listings they’ve created)
+* Allow bookings to be made by users (without payment)
+* Tagging of artwork/authors implemented
+* Search* feature implemented
+
+## Documentation:
+* Technical plan (Specific details about how we plan to produce the above deliverables)
+* Risk assessment metrics/specifications 
+
+
+## Priorities following discussion with Rajesh: 
+* Artist sign up first
+* Second - look at the front end interface for selection. 
+
