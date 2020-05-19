@@ -9,6 +9,10 @@
 
 [Google drive](https://drive.google.com/drive/folders/1Xfq7Ruo_GspdJjo7WOUox2QbkW-Op9S2)
 
+[Decision log](https://drive.google.com/drive/folders/1iYhZpYybp8P49NJvLjJHi0LR8Y73D9XV)
+
+[Reflection log](https://drive.google.com/drive/folders/13dqkvUxxjKxglDAhjtPtaC6lo8LbTtnX)
+
 # Meetings
 * [Meetings page](https://github.com/20-S1-2-C-Professional-Services/Professional-Services-Artsource/wiki/Meetings)
 
